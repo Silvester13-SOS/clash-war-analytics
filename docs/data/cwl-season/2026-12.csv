@@ -1,55 +1,74 @@
 CWL Season: December 2026 - Player Performance
 Player,TH,Attacks,Wars,3-Star%,2-Star%,1-Star%,0-Star%,Avg Stars,Avg Destruction%
-joshu,19,2,2,50.0%,0.0%,0.0%,50.0%,1.5,50.0%
-kat,19,2,2,50.0%,0.0%,0.0%,50.0%,1.5,50.0%
-brocaleb,19,2,2,50.0%,0.0%,0.0%,50.0%,1.5,50.0%
-YokoEno,19,2,2,50.0%,0.0%,0.0%,50.0%,1.5,50.0%
-MonseurMaiDra,19,2,2,50.0%,0.0%,0.0%,50.0%,1.5,50.0%
-rackam,19,2,2,0.0%,50.0%,0.0%,50.0%,1.0,43.5%
-Roodies Raiders,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-LLoh7,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-Brad,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-Little Roodie!,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-asaporo,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-lloh8,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-muffinstuffer,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-CRASH,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
-adanac10,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
+joshu,19,3,3,66.7%,0.0%,0.0%,33.3%,2.0,66.7%
+asaporo,19,1,1,0.0%,100.0%,0.0%,0.0%,2.0,86.0%
+brocaleb,19,3,3,66.7%,0.0%,0.0%,33.3%,2.0,66.7%
+rackam,19,1,1,0.0%,100.0%,0.0%,0.0%,2.0,87.0%
+Roodies Raiders,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+Brad,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+Little Roodie!,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+lloh8,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+muffinstuffer,19,1,1,0.0%,0.0%,100.0%,0.0%,1.0,88.0%
+kat,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+YokoEno,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+MonseurMaiDra,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+CRASH,19,3,3,33.3%,0.0%,0.0%,66.7%,1.0,33.3%
+LLoh7,19,3,3,0.0%,33.3%,0.0%,66.7%,0.67,29.0%
+adanac10,19,3,3,0.0%,33.3%,0.0%,66.7%,0.67,31.3%
+jay,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
+alphaster17,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
+Ryan,19,2,2,0.0%,0.0%,0.0%,100.0%,0.0,0.0%
 
 CWL Season: December 2026 - War Results
 Opponent,Result,Our Stars,Their Stars,Our Destruction%,Their Destruction%,Team Size,Date
-king of war,IN_PROGRESS,17,21,39.1%,46.7%,15v15,12/04/2026
-The LegendsVN⚔️,IN_PROGRESS,0,0,0.0%,0.0%,15v15,12/05/2026
+king of war,LOSS,39,45,96.1%,100.0%,15v15,12/04/2026
+The LegendsVN⚔️,IN_PROGRESS,6,0,13.3%,0.0%,15v15,12/05/2026
+The♦legend,IN_PROGRESS,0,0,0.0%,0.0%,15v15,12/06/2026
 
 CWL Season: December 2026 - Individual Attacks
 War Opponent,Attacker,Attacker TH,Defender,Defender TH,Stars,Destruction%,Duration
-king of war,Roodies Raiders,19,Missed,0,0,0.0%,
-king of war,Little Roodie!,19,Missed,0,0,0.0%,
-king of war,LLoh7,19,Missed,0,0,0.0%,
-king of war,asaporo,19,Missed,0,0,0.0%,
-king of war,muffinstuffer,19,Missed,0,0,0.0%,
-king of war,lloh8,19,Missed,0,0,0.0%,
-king of war,Brad,19,Missed,0,0,0.0%,
-king of war,adanac10,19,Missed,0,0,0.0%,
-king of war,CRASH,19,Missed,0,0,0.0%,
 king of war,YokoEno,19,ᵁᴺᴿ⚝HōNōRāblē⚕️,19,3,100.0%,2:45
 king of war,brocaleb,19,[KW] Luisito 14,19,3,100.0%,1:51
 king of war,joshu,19,⚡NH Almighty⚡,19,3,100.0%,2:09
 king of war,MonseurMaiDra,19,{KW}Cristian,19,3,100.0%,2:26
 king of war,kat,19,[KW] YeuryDR,19,3,100.0%,1:33
 king of war,rackam,19,[KW] MIRAGE☆★,19,2,87.0%,2:45
-The LegendsVN⚔️,brocaleb,19,Missed,0,0,0.0%,
+king of war,muffinstuffer,19,Melvin,19,1,88.0%,2:35
+king of war,LLoh7,19,[KW] Bell*Kun,19,2,87.0%,1:48
+king of war,lloh8,19,[KW] Chilin,19,3,100.0%,2:12
+king of war,Little Roodie!,19,[KW] Anni ❣️,19,3,100.0%,2:04
+king of war,CRASH,19,Diego.S,19,3,100.0%,2:43
+king of war,Roodies Raiders,19,[KW] Bek Bek,19,3,100.0%,2:02
+king of war,adanac10,19,[KW] STARLING ✨,19,2,94.0%,2:34
+king of war,Brad,19,[KW] PlayNow‼️,19,3,100.0%,2:18
+king of war,asaporo,19,MxP⚡⚡ANGELITO⚡⚡,19,2,86.0%,3:00
+The LegendsVN⚔️,Ryan,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,Roodies Raiders,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,Little Roodie!,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,LLoh7,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,YokoEno,19,Missed,0,0,0.0%,
-The LegendsVN⚔️,joshu,19,Missed,0,0,0.0%,
-The LegendsVN⚔️,asaporo,19,Missed,0,0,0.0%,
-The LegendsVN⚔️,muffinstuffer,19,Missed,0,0,0.0%,
-The LegendsVN⚔️,rackam,19,Missed,0,0,0.0%,
+The LegendsVN⚔️,jay,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,kat,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,lloh8,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,MonseurMaiDra,19,Missed,0,0,0.0%,
+The LegendsVN⚔️,alphaster17,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,Brad,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,adanac10,19,Missed,0,0,0.0%,
 The LegendsVN⚔️,CRASH,19,Missed,0,0,0.0%,
+The LegendsVN⚔️,brocaleb,19,⚡️L⚡️,19,3,100.0%,1:42
+The LegendsVN⚔️,joshu,19,Kira❤️,19,3,100.0%,1:56
+The♦legend,brocaleb,19,Missed,0,0,0.0%,
+The♦legend,Ryan,19,Missed,0,0,0.0%,
+The♦legend,Roodies Raiders,19,Missed,0,0,0.0%,
+The♦legend,Little Roodie!,19,Missed,0,0,0.0%,
+The♦legend,LLoh7,19,Missed,0,0,0.0%,
+The♦legend,YokoEno,19,Missed,0,0,0.0%,
+The♦legend,joshu,19,Missed,0,0,0.0%,
+The♦legend,jay,19,Missed,0,0,0.0%,
+The♦legend,kat,19,Missed,0,0,0.0%,
+The♦legend,lloh8,19,Missed,0,0,0.0%,
+The♦legend,MonseurMaiDra,19,Missed,0,0,0.0%,
+The♦legend,alphaster17,19,Missed,0,0,0.0%,
+The♦legend,Brad,19,Missed,0,0,0.0%,
+The♦legend,adanac10,19,Missed,0,0,0.0%,
+The♦legend,CRASH,19,Missed,0,0,0.0%,
