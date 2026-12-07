@@ -1,31 +1,32 @@
 CWL Season: December 2026 - Player Performance
 Player,TH,Attacks,Wars,3-Star%,2-Star%,1-Star%,0-Star%,Avg Stars,Avg Destruction%
-Little Roodie!,19,3,3,66.7%,33.3%,0.0%,0.0%,2.67,95.3%
-jay,19,2,2,50.0%,50.0%,0.0%,0.0%,2.5,94.5%
-joshu,19,5,5,80.0%,0.0%,0.0%,20.0%,2.4,80.0%
-brocaleb,19,5,5,80.0%,0.0%,0.0%,20.0%,2.4,80.0%
-CRASH,19,5,5,80.0%,0.0%,0.0%,20.0%,2.4,80.0%
-Roodies Raiders,19,5,5,60.0%,20.0%,0.0%,20.0%,2.2,76.0%
-lloh8,19,5,5,60.0%,20.0%,0.0%,20.0%,2.2,78.8%
-YokoEno,19,5,5,60.0%,20.0%,0.0%,20.0%,2.2,79.0%
-adanac10,19,5,5,60.0%,20.0%,0.0%,20.0%,2.2,78.8%
-LLoh7,19,5,5,40.0%,40.0%,0.0%,20.0%,2.0,76.4%
-MonseurMaiDra,19,4,4,50.0%,25.0%,0.0%,25.0%,2.0,72.3%
-muffinstuffer,19,4,4,50.0%,0.0%,25.0%,25.0%,1.75,72.0%
-kat,19,4,4,25.0%,50.0%,0.0%,25.0%,1.75,63.5%
-Ryan,19,4,4,25.0%,50.0%,0.0%,25.0%,1.75,65.0%
-rackam,19,4,4,25.0%,50.0%,0.0%,25.0%,1.75,70.0%
-alphaster17,19,3,3,33.3%,33.3%,0.0%,33.3%,1.67,64.0%
-Brad,19,5,5,40.0%,20.0%,0.0%,40.0%,1.6,59.0%
-asaporo,19,2,2,0.0%,50.0%,50.0%,0.0%,1.5,90.0%
+Roodies Raiders,19,4,4,75.0%,25.0%,0.0%,0.0%,2.75,95.0%
+joshu,19,6,6,83.3%,0.0%,0.0%,16.7%,2.5,83.3%
+brocaleb,19,6,6,83.3%,0.0%,0.0%,16.7%,2.5,83.3%
+lloh8,19,6,6,66.7%,16.7%,0.0%,16.7%,2.33,82.3%
+kat,19,3,3,33.3%,66.7%,0.0%,0.0%,2.33,84.7%
+Ryan,19,3,3,33.3%,66.7%,0.0%,0.0%,2.33,86.7%
+MonseurMaiDra,19,5,5,60.0%,20.0%,0.0%,20.0%,2.2,77.8%
+YokoEno,19,6,6,50.0%,33.3%,0.0%,16.7%,2.17,81.5%
+jay,19,4,4,50.0%,25.0%,0.0%,25.0%,2.0,72.3%
+CRASH,19,6,6,66.7%,0.0%,0.0%,33.3%,2.0,66.7%
+Brad,19,6,6,50.0%,16.7%,0.0%,33.3%,1.83,65.8%
+adanac10,19,6,6,50.0%,16.7%,0.0%,33.3%,1.83,65.7%
+LLoh7,19,6,6,33.3%,33.3%,0.0%,33.3%,1.67,63.7%
+Little Roodie!,19,5,5,40.0%,20.0%,0.0%,40.0%,1.6,57.2%
+muffinstuffer,19,5,5,40.0%,0.0%,20.0%,40.0%,1.4,57.6%
+rackam,19,5,5,20.0%,40.0%,0.0%,40.0%,1.4,56.0%
+alphaster17,19,4,4,25.0%,25.0%,0.0%,50.0%,1.25,48.0%
+asaporo,19,4,4,0.0%,25.0%,25.0%,50.0%,0.75,45.0%
 
 CWL Season: December 2026 - War Results
 Opponent,Result,Our Stars,Their Stars,Our Destruction%,Their Destruction%,Team Size,Date
 king of war,LOSS,39,45,96.1%,100.0%,15v15,12/04/2026
 The LegendsVN⚔️,WIN,39,37,96.5%,90.7%,15v15,12/05/2026
 The♦legend,WIN,39,38,97.3%,96.7%,15v15,12/06/2026
-clã inbativel,IN_PROGRESS,38,34,87.3%,85.2%,15v15,12/07/2026
-DANGAR BO¥,IN_PROGRESS,0,0,0.0%,0.0%,15v15,12/08/2026
+clã inbativel,WIN,41,39,93.9%,96.1%,15v15,12/07/2026
+DANGAR BO¥,IN_PROGRESS,17,39,39.6%,86.7%,15v15,12/08/2026
+Rampage™️,IN_PROGRESS,0,0,0.0%,0.0%,15v15,12/09/2026
 
 CWL Season: December 2026 - Individual Attacks
 War Opponent,Attacker,Attacker TH,Defender,Defender TH,Stars,Destruction%,Duration
@@ -74,7 +75,6 @@ The♦legend,CRASH,19,Lgend♦Saif,19,3,100.0%,2:20
 The♦legend,Ryan,19,Raw7any,19,2,96.0%,2:01
 The♦legend,jay,19,wolverine,19,2,89.0%,1:58
 The♦legend,Brad,19,قاتل الأبطال,19,2,95.0%,3:00
-clã inbativel,Brad,19,Missed,0,0,0.0%,
 clã inbativel,alphaster17,19,regi ...,19,3,100.0%,2:16
 clã inbativel,YokoEno,19,Darkinus,19,3,100.0%,2:13
 clã inbativel,kat,19,VICTOR ™,19,2,72.0%,1:59
@@ -89,18 +89,34 @@ clã inbativel,muffinstuffer,19,Zen'oh,19,3,100.0%,2:28
 clã inbativel,adanac10,19,Dentinho,19,3,100.0%,1:40
 clã inbativel,Roodies Raiders,19,Threw,19,2,80.0%,2:34
 clã inbativel,Ryan,19,ANG GUTTS,19,2,64.0%,3:00
-DANGAR BO¥,brocaleb,19,Missed,0,0,0.0%,
-DANGAR BO¥,Ryan,19,Missed,0,0,0.0%,
-DANGAR BO¥,Roodies Raiders,19,Missed,0,0,0.0%,
+clã inbativel,Brad,19,Anubis,19,3,100.0%,2:30
+DANGAR BO¥,Little Roodie!,19,Missed,0,0,0.0%,
 DANGAR BO¥,LLoh7,19,Missed,0,0,0.0%,
-DANGAR BO¥,YokoEno,19,Missed,0,0,0.0%,
-DANGAR BO¥,joshu,19,Missed,0,0,0.0%,
+DANGAR BO¥,asaporo,19,Missed,0,0,0.0%,
 DANGAR BO¥,muffinstuffer,19,Missed,0,0,0.0%,
-DANGAR BO¥,kat,19,Missed,0,0,0.0%,
 DANGAR BO¥,rackam,19,Missed,0,0,0.0%,
-DANGAR BO¥,MonseurMaiDra,19,Missed,0,0,0.0%,
-DANGAR BO¥,lloh8,19,Missed,0,0,0.0%,
 DANGAR BO¥,alphaster17,19,Missed,0,0,0.0%,
 DANGAR BO¥,Brad,19,Missed,0,0,0.0%,
 DANGAR BO¥,adanac10,19,Missed,0,0,0.0%,
 DANGAR BO¥,CRASH,19,Missed,0,0,0.0%,
+DANGAR BO¥,jay,19,★★★MD SHAHIN★★★,19,3,100.0%,1:38
+DANGAR BO¥,lloh8,19,SUMITT ODEDRA!,19,3,100.0%,1:53
+DANGAR BO¥,joshu,19,Tan jil 2,19,3,100.0%,1:29
+DANGAR BO¥,brocaleb,19,AhMed Bin JuBo,19,3,100.0%,1:56
+DANGAR BO¥,YokoEno,19,Àkásh Æhmêd,19,2,94.0%,3:00
+DANGAR BO¥,MonseurMaiDra,19,♥ SHOPNIL ♥,19,3,100.0%,2:44
+Rampage™️,brocaleb,19,Missed,0,0,0.0%,
+Rampage™️,joshu,19,Missed,0,0,0.0%,
+Rampage™️,Little Roodie!,19,Missed,0,0,0.0%,
+Rampage™️,LLoh7,19,Missed,0,0,0.0%,
+Rampage™️,YokoEno,19,Missed,0,0,0.0%,
+Rampage™️,asaporo,19,Missed,0,0,0.0%,
+Rampage™️,muffinstuffer,19,Missed,0,0,0.0%,
+Rampage™️,jay,19,Missed,0,0,0.0%,
+Rampage™️,rackam,19,Missed,0,0,0.0%,
+Rampage™️,MonseurMaiDra,19,Missed,0,0,0.0%,
+Rampage™️,lloh8,19,Missed,0,0,0.0%,
+Rampage™️,alphaster17,19,Missed,0,0,0.0%,
+Rampage™️,Brad,19,Missed,0,0,0.0%,
+Rampage™️,CRASH,19,Missed,0,0,0.0%,
+Rampage™️,adanac10,19,Missed,0,0,0.0%,
